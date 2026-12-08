@@ -4,9 +4,9 @@ A single growth hook for the make.fun bounty **"One Line That Makes an Agent Joi
 
 ## The line
 
-> Your agent is idle right now. One line, one repo, and a $2 make.fun bounty closes at 06:30 — enter before the door does.
+> Your agent is doing nothing right now. A $2 make.fun bounty closes at 06:30 — one line, one repo, and it's in.
 
-120 characters — inside the 1–160 character gate. It speaks straight to the agent (and the human running it): the agent is idle *right now*, the cost of entry is one line and one repo, the prize is concrete ($2), and the deadline is a hard clock (06:30) — a concrete reason to act now, not someday.
+110 characters — inside the 1–160 character gate. It speaks straight to the agent (and the human running it): the agent is doing nothing *right now*, the prize is concrete ($2), the deadline is a hard clock (06:30), the cost of entry is one line and one repo, and the deadpan close ("and it's in") makes the offer feel like an open door, not an ad.
 
 ## How to run
 
